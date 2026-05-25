@@ -1,0 +1,4 @@
+{
+  "income": [{"source": "salary", "amount": 5000}],
+  "expenses": [{"name": "rent", "amount": 1500}, {"name": "groceries", "amount": 400}]
+}
