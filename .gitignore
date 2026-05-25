@@ -2,3 +2,8 @@
 __pycache__/
 .DS_Store
 .env
+.env
+.venv
+__pycache__
+*.pyc
+data/
